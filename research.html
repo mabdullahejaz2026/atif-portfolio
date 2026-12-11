@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research &amp; Teaching — Atif Riaz Shahid</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        cream: '#f4efe4', cream2: '#ece4d2', ink: '#16140f', ink2: '#1f1c15',
+        orange: '#ea6a2e', 'orange-light': '#f3936a', line: '#e4dcc9',
+        muted: '#6b6558', 'muted-dark': '#c9c2b2',
+      },
+      fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
+      screens: { 'md-lg': '900px' },
+    }
+  }
+}
+</script>
+<style>
+.course-box{display:flex;align-items:flex-start;gap:10px;background:var(--cream-2);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.course-icon{width:34px;height:34px;border-radius:8px;background:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.section-cols{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:22px;align-items:start}
+.col-stack{display:flex;flex-direction:column;gap:18px}
+.section-label{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.section-label .bar{width:28px;height:2.5px;background:var(--orange);border-radius:2px;flex-shrink:0}
+.section-label span{font-size:11.5px;font-weight:800;color:var(--ink);text-transform:uppercase;letter-spacing:.07em}
+.qual-row{display:flex;gap:12px;align-items:flex-start}
+.qual-icon{width:32px;height:32px;border-radius:8px;background:var(--cream-2);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.exp-row{display:flex;gap:12px;align-items:flex-start}
+.exp-icon{width:36px;height:36px;border-radius:10px;background:var(--cream-2);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.ri-item{display:flex;align-items:flex-start;gap:9px}
+.card-dark{background:var(--ink);color:var(--cream)}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+@media(max-width:900px){.section-cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="sticky top-[18px] z-40 px-5">
+  <div class="nav max-w-[1180px] mx-auto bg-ink rounded-full shadow-[0_10px_30px_rgba(22,20,15,0.18)]">
+    <div class="nav-row flex items-center justify-between gap-5 px-[10px] pl-[18px] py-[10px] relative">
+      <a href="index.html" class="flex items-center gap-[10px] text-white font-extrabold text-base"><img src="assets/images/ars-gold-swoosh-logo.png" alt="ARS Logo" style="height:48px;width:auto;display:block"></a>
+      <nav class="navlinks text-muted-dark font-semibold">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="expertise.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="research.html" style="color:#fff">Research &amp; Teaching</a>
+        <a href="travel.html">Travel &amp; Storytelling</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="bg-white text-ink px-5 py-[10px] rounded-full text-[13px] font-bold hover:bg-orange hover:text-white transition-colors whitespace-nowrap">Let's Talk</a>
+      <button class="nav-toggle bg-transparent border-0 cursor-pointer p-[6px] items-center justify-center gap-[5px]" aria-label="Menu"><span class="block w-[22px] h-[2px] bg-white rounded-sm transition-all"></span><span class="block w-[22px] h-[2px] bg-white rounded-sm transition-all"></span><span class="block w-[22px] h-[2px] bg-white rounded-sm transition-all"></span></button>
+    </div>
+  </div>
+</div>
+
+<!-- HERO -->
+<div style="background:var(--cream);padding-block:72px 56px">
+  <div class="max-w-[1180px] mx-auto px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <div>
+      <div style="display:flex;gap:10px;margin-bottom:20px;flex-wrap:wrap;align-items:center">
+        <span style="font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)">ACADEMIA</span>
+        <span style="color:var(--orange);font-weight:800">•</span>
+        <span style="font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)">RESEARCH</span>
+        <span style="color:var(--orange);font-weight:800">•</span>
+        <span style="font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--orange)">INDUSTRY</span>
+      </div>
+      <h1 style="font-size:54px;line-height:1.05;color:var(--ink);margin-bottom:16px">Research &amp; <span style="color:var(--orange)">Teaching</span></h1>
+      <p style="font-size:16px;color:var(--muted);max-width:480px;line-height:1.65">Bridging academic learning with industry practice through teaching, research and real-world media experience.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
+        <div style="display:inline-flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 20px">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.657 2.686 3 6 3s6-1.343 6-3v-5"/></svg>
+          <span style="font-size:13px;font-weight:700;color:var(--ink)">6+ Years Teaching Experience</span>
+        </div>
+        <div style="display:inline-flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 20px">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          <span style="font-size:13px;font-weight:700;color:var(--ink)">MS Media Sciences</span>
+        </div>
+      </div>
+    </div>
+    <div style="position:relative">
+      <div style="border-radius:24px;overflow:hidden;height:272px;position:relative">
+        <img src="assets/images/portfolio/university-teaching.jpg" alt="Teaching at university" style="width:100%;height:100%;object-fit:cover;object-position:center top">
+        <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(10,10,20,0.45) 0%,rgba(0,0,0,0) 55%)"></div>
+        <div style="position:absolute;bottom:16px;left:20px;right:20px;display:flex;gap:10px;flex-wrap:wrap">
+          <span style="background:rgba(255,255,255,0.92);border-radius:999px;padding:5px 14px;font-size:12px;font-weight:700;color:var(--ink)">Media &amp; Communication</span>
+          <span style="background:rgba(255,255,255,0.92);border-radius:999px;padding:5px 14px;font-size:12px;font-weight:700;color:var(--ink)">Digital Media</span>
+          <span style="background:rgba(255,255,255,0.92);border-radius:999px;padding:5px 14px;font-size:12px;font-weight:700;color:var(--ink)">Strategic Communication</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 3-COL MAIN CONTENT -->
+<div style="background:var(--cream-2);padding-block:40px 60px">
+  <div class="max-w-[1180px] mx-auto px-8 section-cols">
+
+    <!-- COL 1 -->
+    <div class="col-stack">
+      <div class="card-dark" style="border-radius:22px;padding:28px">
+        <div class="section-label"><div class="bar"></div><span style="color:var(--orange)">Teaching Philosophy</span></div>
+        <h2 style="font-size:28px;font-weight:800;color:#fff;line-height:1.1;margin-bottom:14px">Beyond the Classroom.</h2>
+        <p style="font-size:13.5px;color:var(--muted-dark);line-height:1.75">I believe media education should extend beyond theory. My teaching approach connects academic concepts with professional practice through project-based learning, practical media production and industry-oriented workflows.</p>
+        <div style="border-left:3px solid var(--orange);padding-left:14px;margin-top:18px">
+          <p style="font-size:14px;font-style:italic;color:var(--orange-light);line-height:1.6">Bridging the gap between academia<br>and the media industry.</p>
+        </div>
+      </div>
+      <div class="card" style="padding:24px">
+        <div class="section-label"><div class="bar"></div><span>Teaching Experience</span></div>
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div class="exp-row">
+            <div class="exp-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <div>
+              <div style="font-size:13.5px;font-weight:800;color:var(--ink)">Riphah Institute of Media Sciences</div>
+              <div style="font-size:11.5px;color:var(--orange);font-weight:600;margin-top:2px">Lecturer &nbsp;|&nbsp; ~6 Years</div>
+              <p style="font-size:12px;color:var(--muted);margin-top:5px;line-height:1.65">Taught undergraduate and MS students, with a focus on practical media production and industry-aligned learning.</p>
+            </div>
+          </div>
+          <div style="height:1px;background:var(--line)"></div>
+          <div class="exp-row">
+            <div class="exp-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <div>
+              <div style="font-size:13.5px;font-weight:800;color:var(--ink)">Riphah Computing Department</div>
+              <div style="font-size:11.5px;color:var(--orange);font-weight:600;margin-top:2px">Lecturer &nbsp;|&nbsp; Several Years</div>
+              <p style="font-size:12px;color:var(--muted);margin-top:5px;line-height:1.65">Taught social media and digital media subjects, contributing to digital skills and media literacy across academic programmes.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card" style="padding:24px">
+        <div class="section-label"><div class="bar"></div><span>Academic Qualifications</span></div>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div class="qual-row"><div class="qual-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 1.657 2.686 3 6 3s6-1.343 6-3v-5"/></svg></div><div><div style="font-size:13px;font-weight:700;color:var(--ink)">MS in Media Sciences</div><div style="font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.5">Riphah International University, Islamabad &nbsp;|&nbsp; 2014 – 2016</div></div></div>
+          <div style="height:1px;background:var(--line)"></div>
+          <div class="qual-row"><div class="qual-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg></div><div><div style="font-size:13px;font-weight:700;color:var(--ink)">BS in Media and Communication Studies</div><div style="font-size:11.5px;color:var(--muted);margin-top:3px;line-height:1.5">International Islamic University, Islamabad &nbsp;|&nbsp; 2007 – 2011</div></div></div>
+          <div style="height:1px;background:var(--line)"></div>
+          <div class="qual-row"><div class="qual-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></div><div><div style="font-size:13px;font-weight:700;color:var(--ink)">PGD in Professional Ethics &amp; Teaching Methodology</div><div style="font-size:11.5px;color:var(--muted);margin-top:3px">Riphah International University, Islamabad</div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COL 2 -->
+    <div class="col-stack">
+      <div class="card" style="padding:24px">
+        <div class="section-label"><div class="bar"></div><span>Courses &amp; Areas of Teaching</span></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <div class="course-box"><div class="course-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="2.5"/><path d="M7 2v20M17 2v20M2 12h5M17 12h5"/></svg></div><span style="font-size:12px;font-weight:700;color:var(--ink);line-height:1.4">Digital Media Projects &amp; Productions</span></div>
+          <div class="course-box"><div class="course-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><span style="font-size:12px;font-weight:700;color:var(--ink)">Digital Media</span></div>
+          <div class="course-box"><div class="course-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-2.5 2-5 2a8 8 0 01-8-8C6.5 1 4 3 4 3v14l5-3 4 3 5-3 4 3V4z"/></svg></div><span style="font-size:12px;font-weight:700;color:var(--ink)">Social Media Marketing</span></div>
+          <div class="course-box"><div class="course-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div><span style="font-size:12px;font-weight:700;color:var(--ink)">Communication</span></div>
+          <div class="course-box"><div class="course-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div><span style="font-size:12px;font-weight:700;color:var(--ink);line-height:1.4">Presentation &amp; Communication Skills</span></div>
+          <div class="course-box"><div class="course-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div><span style="font-size:12px;font-weight:700;color:var(--ink)">Principles of Digital Media</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="section-label"><div class="bar"></div><span>Academic Research</span></div>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div class="card" style="padding:22px">
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="width:38px;height:38px;border-radius:10px;background:var(--cream-2);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+              <div><div style="font-size:10.5px;font-weight:800;color:var(--orange);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px">MS THESIS &nbsp;·&nbsp; 2014 – 2016</div><h3 style="font-size:14px;font-weight:800;color:var(--ink);line-height:1.4">Political Parties on Social Media: A Case Study of Crisis Management Strategies</h3><p style="font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.65">Explored how political parties use social media platforms to manage communication during political crises, examining public engagement, crisis response and organisational reputation.</p></div>
+            </div>
+          </div>
+          <div class="card" style="padding:22px">
+            <div style="display:flex;gap:12px;align-items:flex-start">
+              <div style="width:38px;height:38px;border-radius:10px;background:var(--cream-2);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+              <div><div style="font-size:10.5px;font-weight:800;color:var(--orange);text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px">BS THESIS &nbsp;·&nbsp; 2007 – 2011</div><h3 style="font-size:14px;font-weight:800;color:var(--ink);line-height:1.4">Media and Government Relationship during the Pakistan Peoples Party Era</h3><p style="font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.65">Examined the relationship between media institutions and government during the Pakistan Peoples Party era, focusing on media-government interactions and the political communication environment.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COL 3: PhD dark card -->
+    <div class="card-dark" style="border-radius:22px;padding:28px;display:flex;flex-direction:column">
+      <div style="display:inline-flex;align-items:center;border:2px solid var(--orange);border-radius:999px;padding:5px 16px;margin-bottom:18px;align-self:flex-start"><span style="font-size:11px;font-weight:800;color:var(--orange);text-transform:uppercase;letter-spacing:.07em">PhD in Process</span></div>
+      <div style="font-size:10.5px;font-weight:800;color:var(--muted-dark);text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px">DOCTORAL RESEARCH</div>
+      <h2 style="font-size:21px;font-weight:800;color:#fff;line-height:1.25;margin-bottom:6px">Audience Trust in <span style="color:var(--orange)">AI-Mediated Communication</span></h2>
+      <p style="font-size:13px;font-style:italic;color:var(--muted-dark);margin-top:6px;margin-bottom:14px;line-height:1.5">The Interplay of Transparency and Perceived Authenticity</p>
+      <p style="font-size:13px;color:var(--muted-dark);line-height:1.75;margin-bottom:22px">Exploring how transparency and perceived authenticity shape audience trust in AI-mediated communication, with particular attention to audience perceptions, credibility and communication behaviour.</p>
+      <div style="font-size:11px;font-weight:800;color:var(--orange);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px">Research Interests</div>
+      <div style="display:flex;flex-direction:column;gap:9px;margin-bottom:24px">
+        <div class="ri-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><span style="font-size:12.5px;color:var(--muted-dark)">AI-mediated communication</span></div>
+        <div class="ri-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><span style="font-size:12.5px;color:var(--muted-dark)">Audience trust and perceived authenticity</span></div>
+        <div class="ri-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><span style="font-size:12.5px;color:var(--muted-dark)">Transparency and credibility in digital communication</span></div>
+        <div class="ri-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><span style="font-size:12.5px;color:var(--muted-dark)">Strategic communication and organisational reputation</span></div>
+        <div class="ri-item"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:1px"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg><span style="font-size:12.5px;color:var(--muted-dark)">Social media and audience behaviour</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer class="bg-ink text-muted-dark py-[44px] rounded-t-[28px]">
+  <div class="max-w-[1180px] mx-auto px-8 flex justify-between flex-wrap gap-5 items-center">
+    <div style="font-size:13px">© 2026 Atif Riaz Shahid. Digital Strategy &amp; Communications Consultant.</div>
+    <div style="display:flex;gap:20px;font-size:13px">
+      <a href="mailto:aatifriazshahid@gmail.com" class="hover:text-white">Email</a>
+      <a href="https://www.linkedin.com/in/atifriazshahid/" class="hover:text-white">LinkedIn</a>
+      <a href="contact.html" class="hover:text-white">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Atif Riaz Shahid</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        cream: '#f4efe4',
+        cream2: '#ece4d2',
+        ink: '#16140f',
+        ink2: '#1f1c15',
+        orange: '#ea6a2e',
+        'orange-light': '#f3936a',
+        line: '#e4dcc9',
+        muted: '#6b6558',
+        'muted-dark': '#c9c2b2',
+      },
+      fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
+      screens: { 'md-lg': '900px' },
+    }
+  }
+}
+</script>
+<style>
+/* Timeline */
+.dtl{display:flex;flex-direction:column}
+.dtl-row{display:grid;grid-template-columns:1fr 24px 1fr;gap:0;position:relative}
+.dtl-row:not(:last-child){padding-bottom:36px}
+.dtl-row:not(:last-child)::after{content:'';position:absolute;left:50%;top:26px;bottom:-10px;width:0;border-left:2px dotted #e4dcc9;transform:translateX(-1px)}
+.dtl-left{text-align:right;padding-right:22px}
+.dtl-right{padding-left:22px}
+.dtl-dot{width:24px;height:24px;border-radius:50%;background:#fff;border:2px solid #ea6a2e;display:flex;align-items:center;justify-content:center}
+.dtl-dot.filled{background:#ea6a2e}
+.dtl-dot-inner{width:9px;height:9px;border-radius:50%;background:#ea6a2e}
+.dtl-dot.filled .dtl-dot-inner{background:#fff}
+@media(max-width:760px){
+  .dtl-row{grid-template-columns:24px 1fr}
+  .dtl-left{display:none}
+  .dtl-row:not(:last-child)::after{left:11px}
+}
+/* Who is Atif section */
+.who-grid{display:grid;grid-template-columns:0.85fr 1.15fr;min-height:500px}
+.who-portrait{position:relative;overflow:hidden;min-height:420px}
+.who-content{padding:52px 48px}
+@media(max-width:860px){
+  .who-grid{grid-template-columns:1fr;min-height:0}
+  .who-portrait{min-height:460px}
+  .who-content{padding:36px 24px}
+}
+</style>
+</head>
+<body class="bg-cream text-ink">
+
+<div class="sticky top-[18px] z-40 px-5">
+  <div class="nav max-w-[1180px] mx-auto bg-ink rounded-full shadow-[0_10px_30px_rgba(22,20,15,0.18)]">
+    <div class="nav-row flex items-center justify-between gap-5 px-[10px] pl-[18px] py-[10px] relative">
+      <a href="index.html" class="flex items-center gap-[10px] text-white font-extrabold text-base"><img src="assets/images/ars-gold-swoosh-logo.png" alt="ARS Logo" style="height:48px;width:auto;display:block"></a>
+      <nav class="navlinks text-muted-dark font-semibold">
+        <a href="index.html">Home</a>
+        <a href="about.html" style="color:#fff">About</a>
+        <a href="expertise.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="research.html">Research &amp; Teaching</a>
+        <a href="travel.html">Travel &amp; Storytelling</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="bg-white text-ink px-5 py-[10px] rounded-full text-[13px] font-bold hover:bg-orange hover:text-white transition-colors whitespace-nowrap">Let's Talk</a>
+      <button class="nav-toggle bg-transparent border-0 cursor-pointer p-[6px] items-center justify-center gap-[5px]" aria-label="Menu"><span class="block w-[22px] h-[2px] bg-white rounded-sm transition-all"></span><span class="block w-[22px] h-[2px] bg-white rounded-sm transition-all"></span><span class="block w-[22px] h-[2px] bg-white rounded-sm transition-all"></span></button>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<div class="py-10" style="text-align:center;padding-top:48px">
+  <div class="max-w-[1180px] mx-auto px-8">
+    <h1 style="font-size:40px">About Me</h1>
+    <p class="text-muted" style="margin-top:8px;font-size:13.5px"><a href="index.html">Home</a> / <span class="text-orange">About Me</span></p>
+  </div>
+</div>
+
+<!-- TAG STRIP -->
+<div class="bg-ink text-white py-4 overflow-hidden border-t border-b border-white/[0.08]">
+  <div class="flex gap-7 flex-wrap justify-center items-center font-bold text-sm tracking-[0.01em]">
+    <span>Marketing</span><span class="text-orange">+</span>
+    <span>Strategic Communication</span><span class="text-orange">+</span>
+    <span>Hosting</span><span class="text-orange">+</span>
+    <span>Teaching</span><span class="text-orange">+</span>
+    <span>Atif Roams</span>
+  </div>
+</div>
+
+<!-- MEDIA -->
+<div class="py-[72px]">
+  <div class="max-w-[1180px] mx-auto px-8">
+    <div class="relative rounded-[26px] overflow-hidden" style="height:480px">
+      <img src="assets/images/new/98cf633f-bec8-42c7-8942-7b58501309d5.jpg" alt="Atif Riaz Shahid at work" style="width:100%;height:100%;object-fit:cover;object-position:center">
+    </div>
+  </div>
+</div>
+
+<!-- WHO IS -->
+<div style="background:#1a1a1a;border-radius:28px;margin-inline:20px;max-width:calc(1180px + 64px);margin-left:auto;margin-right:auto;overflow:hidden">
+  <div class="who-grid">
+
+    <!-- LEFT: portrait -->
+    <div class="who-portrait">
+      <div style="position:absolute;width:340px;height:340px;border-radius:50%;background:#ea6a2e;top:60px;left:60px;z-index:0"></div>
+      <img src="assets/images/professional-portrait.png" alt="Atif Riaz Shahid"
+           style="position:relative;z-index:1;width:100%;height:100%;object-fit:cover;object-position:top center;display:block">
+      <div style="position:absolute;bottom:0;left:0;right:0;z-index:2;background:rgba(255,255,255,0.95);padding:16px 22px">
+        <div style="font-size:20px;font-weight:800;color:#111;line-height:1.1">Atif Riaz Shahid</div>
+        <div style="font-size:10.5px;font-weight:600;color:#555;letter-spacing:.06em;margin-top:4px;text-transform:uppercase">Digital Strategy &amp; Communications Consultant</div>
+      </div>
+    </div>
+
+    <!-- RIGHT: content -->
+    <div class="who-content" style="display:flex;flex-direction:column;justify-content:center">
+      <div class="flex items-center gap-[10px]"><div class="w-[30px] h-[2px] bg-orange rounded-sm flex-shrink-0"></div><span class="inline-flex items-center gap-2 text-[13px] font-bold" style="color:#fff">About Me</span></div>
+      <h2 style="font-size:36px;font-weight:900;margin-top:12px;color:#fff;line-height:1.1">Who is <span class="text-orange">Atif Riaz Shahid?</span></h2>
+      <p style="color:rgba(255,255,255,0.55);font-size:13.5px;font-style:italic;margin-top:10px">Digital Strategy &amp; Communications Consultant &nbsp;|&nbsp; Educator &nbsp;|&nbsp; Content Creator &nbsp;|&nbsp; Traveller</p>
+      <p class="text-muted" style="margin-top:16px;font-size:14.5px">I'm a digital strategy and communications consultant with 15+ years of experience helping businesses, brands and institutions build stronger brands, reach the right audiences and achieve meaningful growth through digital marketing, strategic communication and creative media.</p>
+      <p class="text-muted" style="margin-top:10px;font-size:14.5px">I have led marketing and communication initiatives across real estate, healthcare, education and other sectors, founded my own agency, and taught at the university level. I also create travel and documentary-style content, exploring people, places and perspectives.</p>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-0 mt-7 pt-6 border-t border-white/[0.12]">
+        <div style="text-align:center;padding:0 8px">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ea6a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:8px"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          <div style="font-size:13px;font-weight:800;color:#ea6a2e">15+ Years</div>
+          <div style="font-size:11.5px;color:rgba(255,255,255,0.5);margin-top:2px">of Experience</div>
+        </div>
+        <div style="text-align:center;padding:0 8px;border-left:1px solid rgba(255,255,255,0.12)">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ea6a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:8px"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          <div style="font-size:13px;font-weight:800;color:#fff">University</div>
+          <div style="font-size:11.5px;color:rgba(255,255,255,0.5);margin-top:2px">Teaching</div>
+        </div>
+        <div style="text-align:center;padding:0 8px;border-left:1px solid rgba(255,255,255,0.12)">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ea6a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:8px"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+          <div style="font-size:13px;font-weight:800;color:#fff">Agency</div>
+          <div style="font-size:11.5px;color:rgba(255,255,255,0.5);margin-top:2px">Leadership</div>
+        </div>
+        <div style="text-align:center;padding:0 8px;border-left:1px solid rgba(255,255,255,0.12)">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ea6a2e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-bottom:8px"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          <div style="font-size:13px;font-weight:800;color:#fff">Content</div>
+          <div style="font-size:11.5px;color:rgba(255,255,255,0.5);margin-top:2px">Creation</div>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px">
+        <a href="portfolio.html" class="inline-flex items-center gap-2 px-[26px] py-[14px] rounded-full font-bold text-sm bg-orange text-white hover:bg-orange-light transition-colors">View Portfolio ↗</a>
+        <a href="assets/Atif-Riaz-Shahid-CV.pdf" class="inline-flex items-center gap-2 px-[26px] py-[14px] rounded-full font-bold text-sm border border-white text-white hover:bg-white/10 transition-colors" download>Download CV ↓</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FEATURE BOXES -->
+<div style="padding-block:32px 24px">
+  <div class="max-w-[1180px] mx-auto px-8">
+    <div class="grid grid-cols-2 md-lg:grid-cols-4 gap-3">
+      <div class="bg-white border border-line rounded-[22px]" style="display:flex;gap:12px;align-items:center;padding:14px 16px">
+        <div style="width:36px;height:36px;border-radius:10px;background:#ea6a2e;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+        </div>
+        <div>
+          <h3 style="font-size:13.5px;font-weight:800;line-height:1.2">Strategy &amp; Growth</h3>
+          <p class="text-muted" style="font-size:11.5px;margin-top:3px;line-height:1.4">Data-informed strategies for measurable results.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-line rounded-[22px]" style="display:flex;gap:12px;align-items:center;padding:14px 16px">
+        <div style="width:36px;height:36px;border-radius:10px;background:#ea6a2e;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
+        </div>
+        <div>
+          <h3 style="font-size:13.5px;font-weight:800;line-height:1.2">Brand &amp; Communication</h3>
+          <p class="text-muted" style="font-size:11.5px;margin-top:3px;line-height:1.4">Credible, consistent brand experiences.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-line rounded-[22px]" style="display:flex;gap:12px;align-items:center;padding:14px 16px">
+        <div style="width:36px;height:36px;border-radius:10px;background:#ea6a2e;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="15" height="14" rx="2"/><path d="M17 9l5-3v12l-5-3"/></svg>
+        </div>
+        <div>
+          <h3 style="font-size:13.5px;font-weight:800;line-height:1.2">Creative Media</h3>
+          <p class="text-muted" style="font-size:11.5px;margin-top:3px;line-height:1.4">Story-led content &amp; multimedia production.</p>
+        </div>
+      </div>
+      <div class="bg-white border border-line rounded-[22px]" style="display:flex;gap:12px;align-items:center;padding:14px 16px">
+        <div style="width:36px;height:36px;border-radius:10px;background:#ea6a2e;display:flex;align-items:center;justify-content:center;flex-shrink:0">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <div>
+          <h3 style="font-size:13.5px;font-weight:800;line-height:1.2">Global Perspective</h3>
+          <p class="text-muted" style="font-size:11.5px;margin-top:3px;line-height:1.4">Industry, academia &amp; travel combined.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TIMELINE -->
+<div class="py-[72px]">
+  <div class="max-w-[1180px] mx-auto px-8">
+    <div style="text-align:center;margin-bottom:40px">
+      <div class="flex items-center gap-[10px] justify-center"><div class="w-[30px] h-[2px] bg-orange rounded-sm flex-shrink-0"></div><span class="inline-flex items-center gap-2 text-[13px] font-bold text-ink">Career Timeline</span></div>
+      <h2 style="font-size:28px;margin-top:10px">The Way My <span class="text-orange">Career</span> Has Moved</h2>
+    </div>
+    <div class="dtl">
+
+      <div class="dtl-row">
+        <div class="dtl-left"><h3 style="font-size:16px">KINDL</h3><p class="text-muted" style="font-size:13px;margin-top:4px">April 2026 – Present</p></div>
+        <div class="dtl-dot filled"><div class="dtl-dot-inner"></div></div>
+        <div class="dtl-right"><h3 style="font-size:16px">Head of Digital Media &amp; Marketing</h3><p class="text-muted" style="font-size:13.5px;margin-top:6px">Leading digital marketing strategy, Meta and Google Ads, admissions campaigns, content planning, copywriting, scriptwriting and social media communications.</p></div>
+      </div>
+
+      <div class="dtl-row">
+        <div class="dtl-left"><h3 style="font-size:16px">Spark Media Marketing</h3><p class="text-muted" style="font-size:13px;margin-top:4px">2021 – 2025</p></div>
+        <div class="dtl-dot"><div class="dtl-dot-inner"></div></div>
+        <div class="dtl-right"><h3 style="font-size:16px">Founder &amp; CEO</h3><p class="text-muted" style="font-size:13.5px;margin-top:6px">Founded and managed a digital agency delivering marketing, branding, advertising, graphic design, video production and content solutions across multiple industries.</p></div>
+      </div>
+
+      <div class="dtl-row">
+        <div class="dtl-left"><h3 style="font-size:16px">Riphah International University</h3><p class="text-muted" style="font-size:13px;margin-top:4px">Sep 2018 – Sep 2024 · Concurrent</p></div>
+        <div class="dtl-dot"><div class="dtl-dot-inner"></div></div>
+        <div class="dtl-right"><h3 style="font-size:16px">Visiting Lecturer</h3><p class="text-muted" style="font-size:13.5px;margin-top:6px">Taught BS/MS students Digital Media Production, Social Media Marketing, Digital Media Projects &amp; Productions, and Presentation &amp; Communication Skills.</p></div>
+      </div>
+
+      <div class="dtl-row">
+        <div class="dtl-left"><h3 style="font-size:16px">Media Clicks Pvt. Ltd.</h3><p class="text-muted" style="font-size:13px;margin-top:4px">2014 – 2019</p></div>
+        <div class="dtl-dot"><div class="dtl-dot-inner"></div></div>
+        <div class="dtl-right"><h3 style="font-size:16px">Communication Officer</h3><p class="text-muted" style="font-size:13.5px;margin-top:6px">Managed media coordination and communication initiatives involving QWP, UNIDO, healthcare, restaurants and the Street Children Programme with the Government of Khyber Pakhtunkhwa.</p></div>
+      </div>
+
+      <div class="dtl-row">
+        <div class="dtl-left"><h3 style="font-size:16px">NETSOL Technologies</h3><p class="text-muted" style="font-size:13px;margin-top:4px">May – Aug 2013</p></div>
+        <div class="dtl-dot"><div class="dtl-dot-inner"></div></div>
+        <div class="dtl-right"><h3 style="font-size:16px">Social Media Expert</h3><p class="text-muted" style="font-size:13.5px;margin-top:6px">Managed social media and customer engagement; supported the PML-N social media cell's campaign activity.</p></div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- EDUCATION -->
+<div class="py-10" style="background:#ece4d2;border-radius:28px;margin-inline:20px;max-width:calc(1180px + 64px);margin-left:auto;margin-right:auto;margin-bottom:24px">
+  <div class="max-w-[1180px] mx-auto px-8" style="padding-block:48px">
+    <h2 style="font-size:24px;margin-bottom:24px">Education</h2>
+    <div class="grid md-lg:grid-cols-2 gap-7">
+
+      <div class="bg-white border border-line rounded-[22px] p-[26px]" style="border-left:4px solid #ea6a2e;background:#fff8f3">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+          <div class="inline-block rounded-full px-4 py-1.5 text-[12.5px] font-bold" style="background:#ea6a2e;color:#fff">In Progress</div>
+          <span class="text-muted" style="font-size:12.5px">2026 – Present</span>
+        </div>
+        <h3 style="font-size:16px;font-weight:800">PhD, Media &amp; Communication Studies</h3>
+        <p class="text-muted" style="font-size:13px;margin-top:8px"><strong>Research Topic:</strong> <em>Trust in AI-Mediated Communication: Audience Perception, Credibility and Ethical Implications in Digital Media Environments</em></p>
+      </div>
+
+      <div class="bg-white border border-line rounded-[22px] p-[26px]">
+        <div class="inline-block bg-cream2 border border-line rounded-full px-4 py-1.5 text-[12.5px] font-bold text-ink">2014 – 2016</div>
+        <h3 style="font-size:16px;margin-top:10px">MS, Media Sciences</h3>
+        <p class="text-muted" style="font-size:13.5px;margin-top:4px">Riphah International University</p>
+        <p class="text-muted" style="font-size:13px;margin-top:8px">Thesis: <em>Political Parties on Social Media: A Case Study of Crisis Management Strategies</em></p>
+      </div>
+
+      <div class="bg-white border border-line rounded-[22px] p-[26px]">
+        <div class="inline-block bg-cream2 border border-line rounded-full px-4 py-1.5 text-[12.5px] font-bold text-ink">2007 – 2011</div>
+        <h3 style="font-size:16px;margin-top:10px">BS, Media &amp; Communication Studies</h3>
+        <p class="text-muted" style="font-size:13.5px;margin-top:4px">International Islamic University, Islamabad</p>
+        <p class="text-muted" style="font-size:13px;margin-top:8px">Thesis: <em>Media and Government Relationship during the Pakistan Peoples Party Era</em></p>
+      </div>
+
+      <div class="bg-white border border-line rounded-[22px] p-[26px]">
+        <div class="inline-block bg-cream2 border border-line rounded-full px-4 py-1.5 text-[12.5px] font-bold text-ink">2019 – 2020</div>
+        <h3 style="font-size:16px;margin-top:10px">Postgraduate Diploma, Professional Ethics &amp; Teaching Methodology</h3>
+        <p class="text-muted" style="font-size:13.5px;margin-top:4px">Riphah International University</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<footer class="bg-ink text-muted-dark py-[44px] rounded-t-[28px]">
+  <div class="max-w-[1180px] mx-auto px-8 flex justify-between flex-wrap gap-5 items-center">
+    <div style="font-size:13px">© 2026 Atif Riaz Shahid. Digital Strategy &amp; Communications Consultant.</div>
+    <div style="display:flex;gap:20px;font-size:13px">
+      <a href="mailto:aatifriazshahid@gmail.com" class="hover:text-white transition-colors">Email</a>
+      <a href="https://www.linkedin.com/in/atifriazshahid/" class="hover:text-white transition-colors">LinkedIn</a>
+      <a href="contact.html" class="hover:text-white transition-colors">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/nav.js"></script>
+</body>
+</html>

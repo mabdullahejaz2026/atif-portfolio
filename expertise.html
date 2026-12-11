@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services — Atif Riaz Shahid</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        cream: '#f4efe4', cream2: '#ece4d2', ink: '#16140f', ink2: '#1f1c15',
+        orange: '#ea6a2e', 'orange-light': '#f3936a', line: '#e4dcc9',
+        muted: '#6b6558', 'muted-dark': '#c9c2b2',
+      },
+      fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
+      screens: { 'md-lg': '900px' },
+    }
+  }
+}
+</script>
+<style>
+/* ── Services page ── */
+.srv-hero { padding: 56px 0 0; overflow: hidden; }
+.srv-hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.srv-eyebrow { font-size: 12.5px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; color: var(--orange); margin-bottom: 14px; }
+.srv-hero-title { font-size: 44px; line-height: 1.08; font-weight: 800; color: var(--ink); margin-bottom: 20px; }
+.srv-hero-desc { font-size: 15px; color: var(--muted); line-height: 1.68; max-width: 500px; margin-bottom: 36px; }
+.srv-pillrow { display: flex; gap: 0; flex-wrap: wrap; }
+.srv-pill { display: flex; align-items: flex-start; gap: 10px; padding-inline: 20px; border-right: 1px solid var(--line); }
+.srv-pill:first-child { padding-left: 0; }
+.srv-pill:last-child { border-right: none; padding-right: 0; }
+.srv-pill i { color: var(--orange); font-size: 20px; margin-top: 2px; flex-shrink: 0; }
+.srv-pill-text { font-size: 12.5px; font-weight: 700; line-height: 1.35; color: var(--ink); }
+.srv-hero-img { border-radius: 24px; overflow: hidden; height: 480px; }
+.srv-hero-img img { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+.srv-section { padding-block: 64px; }
+.srv-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; margin-bottom: 18px; }
+.srv-card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px; transition: box-shadow .2s, transform .2s; }
+.srv-card:hover { box-shadow: 0 10px 36px rgba(0,0,0,.09); transform: translateY(-2px); }
+.srv-card i { color: var(--orange); font-size: 26px; margin-bottom: 2px; }
+.srv-card-title { font-size: 15.5px; font-weight: 800; color: var(--ink); line-height: 1.3; }
+.srv-card-desc { font-size: 13px; color: var(--muted); line-height: 1.65; flex: 1; }
+.srv-card-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; padding-top: 10px; border-top: 2px solid var(--orange); }
+.srv-card-footer-line { width: 40px; height: 2px; background: var(--orange); border-radius: 2px; }
+.srv-card-btn { width: 32px; height: 32px; border-radius: 50%; border: 1.5px solid var(--line); display: flex; align-items: center; justify-content: center; color: var(--ink); font-size: 13px; transition: background .18s, color .18s, border-color .18s; flex-shrink: 0; }
+.srv-card:hover .srv-card-btn { background: var(--orange); color: #fff; border-color: var(--orange); }
+.srv-wide-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.srv-wide-card { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; gap: 20px; align-items: flex-start; position: relative; overflow: hidden; min-height: 190px; transition: box-shadow .2s; }
+.srv-wide-card:hover { box-shadow: 0 10px 36px rgba(0,0,0,.09); }
+.srv-wide-card-left { flex: 1; }
+.srv-wide-card-left i { color: var(--orange); font-size: 28px; margin-bottom: 10px; display: block; }
+.srv-wide-card-title { font-size: 18px; font-weight: 800; color: var(--ink); line-height: 1.25; margin-bottom: 8px; }
+.srv-wide-card-desc { font-size: 13px; color: var(--muted); line-height: 1.65; margin-bottom: 14px; }
+.srv-wide-card-btn { width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid var(--line); display: inline-flex; align-items: center; justify-content: center; color: var(--ink); font-size: 13px; transition: background .18s, color .18s, border-color .18s; }
+.srv-wide-card:hover .srv-wide-card-btn { background: var(--orange); color: #fff; border-color: var(--orange); }
+.srv-wide-card-img { width: 150px; height: 150px; border-radius: 16px; overflow: hidden; flex-shrink: 0; opacity: .22; position: absolute; right: 20px; bottom: 0; top: 0; margin: auto 0; }
+.srv-wide-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.srv-industries-wrap { padding-block: 0 64px; }
+.srv-industries { background: var(--ink); border-radius: 26px; padding: 36px 40px; display: flex; align-items: center; gap: 0; }
+.srv-ind-left { min-width: 230px; padding-right: 36px; border-right: 1px solid rgba(255,255,255,.18); flex-shrink: 0; }
+.srv-ind-eyebrow { font-size: 11.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
+.srv-ind-title { font-size: 22px; font-weight: 800; color: #fff; line-height: 1.2; }
+.srv-ind-icons { display: flex; gap: 0; flex: 1; justify-content: space-around; padding-left: 36px; flex-wrap: wrap; }
+.srv-ind-item { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
+.srv-ind-item i { color: var(--orange); font-size: 26px; }
+.srv-ind-label { font-size: 11.5px; font-weight: 600; color: rgba(255,255,255,.72); line-height: 1.35; max-width: 80px; text-align: center; }
+.srv-cta { position: relative; min-height: 420px; display: flex; align-items: center; }
+.srv-cta-bg { position: absolute; inset: 0; background: url('assets/images/new/travel-hero.jpg') center/cover no-repeat; }
+.srv-cta-overlay { position: absolute; inset: 0; background: linear-gradient(to right, rgba(22,20,15,.5) 0%, rgba(22,20,15,.55) 45%, rgba(22,20,15,.35) 100%); }
+.srv-cta-content { position: relative; z-index: 2; padding-block: 80px; margin-left: auto; max-width: 560px; }
+.srv-cta-eyebrow { display: flex; align-items: center; gap: 12px; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--orange); margin-bottom: 16px; }
+.srv-cta-eyebrow::before { content: ''; display: block; width: 32px; height: 2px; background: var(--orange); border-radius: 2px; }
+.srv-cta-title { font-size: 44px; font-weight: 800; color: #fff; line-height: 1.08; margin-bottom: 14px; }
+.srv-cta-desc { font-size: 15.5px; color: rgba(255,255,255,.8); line-height: 1.65; margin-bottom: 28px; }
+.container { max-width: var(--maxw); margin-inline: auto; padding-inline: 32px; }
+@media(max-width:1024px){ .srv-grid { grid-template-columns: repeat(2,1fr); } .srv-hero-title { font-size: 38px; } }
+@media(max-width:768px){ .srv-hero-title { font-size: 32px; } .srv-pillrow { gap: 14px; } }
+@media(max-width:640px){ .srv-hero-grid { grid-template-columns: 1fr; } .srv-hero-img { height: 280px; } .srv-hero-title { font-size: 26px; } .srv-pill { border-right: none; padding-left: 0; } .srv-grid { grid-template-columns: 1fr; } .srv-wide-grid { grid-template-columns: 1fr; } .srv-industries { flex-direction: column; gap: 24px; } .srv-ind-left { border-right: none; border-bottom: 1px solid rgba(255,255,255,.18); padding-right: 0; padding-bottom: 24px; min-width: unset; width: 100%; } .srv-ind-icons { padding-left: 0; justify-content: center; gap: 20px; } .srv-cta-content { margin-left: 0; } .srv-cta-title { font-size: 28px; } }
+</style>
+</head>
+<body>
+
+<div class="sticky top-[18px] z-40 px-5">
+  <div class="nav max-w-[1180px] mx-auto bg-ink rounded-full shadow-[0_10px_30px_rgba(22,20,15,0.18)]">
+    <div class="nav-row flex items-center justify-between gap-5 px-[10px] pl-[18px] py-[10px] relative">
+      <a href="index.html" class="flex items-center gap-[10px] text-white font-extrabold text-base"><img src="assets/images/ars-gold-swoosh-logo.png" alt="ARS Logo" style="height:48px;width:auto;display:block"></a>
+      <nav class="navlinks text-muted-dark font-semibold">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="expertise.html" style="color:#fff">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="research.html">Research &amp; Teaching</a>
+        <a href="travel.html">Travel &amp; Storytelling</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="bg-white text-ink px-5 py-[10px] rounded-full text-[13px] font-bold hover:bg-orange hover:text-white transition-colors whitespace-nowrap">Let's Talk</a>
+      <button class="nav-toggle bg-transparent border-0 cursor-pointer p-[6px] items-center justify-center gap-[5px]" aria-label="Menu"><span class="block w-[22px] h-[2px] bg-white rounded-sm transition-all"></span><span class="block w-[22px] h-[2px] bg-white rounded-sm transition-all"></span><span class="block w-[22px] h-[2px] bg-white rounded-sm transition-all"></span></button>
+    </div>
+  </div>
+</div>
+
+<!-- ── HERO ── -->
+<div class="srv-hero">
+  <div class="container srv-hero-grid">
+    <div>
+      <div class="srv-eyebrow">Services</div>
+      <h1 class="srv-hero-title">Strategic Communication,<br>Digital Media &amp;<br><span style="color:var(--orange)">Creative Production</span></h1>
+      <p class="srv-hero-desc">End-to-end communication, marketing and media production services to help organisations, brands and institutions build visibility, engage audiences and create lasting impact.</p>
+      <div class="srv-pillrow">
+        <div class="srv-pill"><i class="fa-regular fa-circle-dot"></i><span class="srv-pill-text">Strategy<br>First</span></div>
+        <div class="srv-pill"><i class="fa-solid fa-layer-group"></i><span class="srv-pill-text">Creative<br>Execution</span></div>
+        <div class="srv-pill"><i class="fa-solid fa-chart-line"></i><span class="srv-pill-text">Measurable<br>Results</span></div>
+        <div class="srv-pill"><i class="fa-solid fa-users"></i><span class="srv-pill-text">Multi-Industry<br>Experience</span></div>
+      </div>
+    </div>
+    <div class="srv-hero-img">
+      <img src="assets/images/new/a152e14e-c8b6-47c1-b7f1-1fba4d0332bb.jpg" alt="Atif at work">
+    </div>
+  </div>
+</div>
+
+<!-- ── SERVICE CARDS ── -->
+<div class="srv-section">
+  <div class="container">
+    <div class="srv-grid">
+      <div class="srv-card"><i class="fa-solid fa-bullhorn"></i><div class="srv-card-title">Digital Strategy<br>&amp; Marketing</div><div class="srv-card-desc">Communication and marketing strategies that build brand visibility and drive audience action.</div><div class="srv-card-footer"><div class="srv-card-footer-line"></div><a href="contact.html" class="srv-card-btn"><i class="fa-solid fa-arrow-right"></i></a></div></div>
+      <div class="srv-card"><i class="fa-solid fa-share-nodes"></i><div class="srv-card-title">Social Media<br>Management</div><div class="srv-card-desc">End-to-end social media management including content, community and performance growth.</div><div class="srv-card-footer"><div class="srv-card-footer-line"></div><a href="contact.html" class="srv-card-btn"><i class="fa-solid fa-arrow-right"></i></a></div></div>
+      <div class="srv-card"><i class="fa-solid fa-circle-play"></i><div class="srv-card-title">Video Production<br>&amp; Storytelling</div><div class="srv-card-desc">Concept, shoot and edit high-quality videos, from brand stories to documentaries and vlogs.</div><div class="srv-card-footer"><div class="srv-card-footer-line"></div><a href="contact.html" class="srv-card-btn"><i class="fa-solid fa-arrow-right"></i></a></div></div>
+      <div class="srv-card"><i class="fa-solid fa-pencil"></i><div class="srv-card-title">Content Strategy<br>&amp; Copywriting</div><div class="srv-card-desc">Audience-focused content, scripts and copy for digital, social and campaigns.</div><div class="srv-card-footer"><div class="srv-card-footer-line"></div><a href="contact.html" class="srv-card-btn"><i class="fa-solid fa-arrow-right"></i></a></div></div>
+      <div class="srv-card"><i class="fa-solid fa-camera"></i><div class="srv-card-title">Graphic Design<br>&amp; Branding</div><div class="srv-card-desc">Brand identity, campaign creatives and visual content for digital and print.</div><div class="srv-card-footer"><div class="srv-card-footer-line"></div><a href="contact.html" class="srv-card-btn"><i class="fa-solid fa-arrow-right"></i></a></div></div>
+      <div class="srv-card"><i class="fa-solid fa-wand-magic-sparkles"></i><div class="srv-card-title">Animation &amp;<br>Motion Graphics</div><div class="srv-card-desc">Engaging animations and motion content to simplify ideas and strengthen messages.</div><div class="srv-card-footer"><div class="srv-card-footer-line"></div><a href="contact.html" class="srv-card-btn"><i class="fa-solid fa-arrow-right"></i></a></div></div>
+      <div class="srv-card"><i class="fa-solid fa-arrow-pointer"></i><div class="srv-card-title">Paid Advertising<br>(Meta &amp; Google)</div><div class="srv-card-desc">Plan, run and optimise Meta and Google Ads campaigns for leads, admissions and sales.</div><div class="srv-card-footer"><div class="srv-card-footer-line"></div><a href="contact.html" class="srv-card-btn"><i class="fa-solid fa-arrow-right"></i></a></div></div>
+      <div class="srv-card"><i class="fa-solid fa-chalkboard-user"></i><div class="srv-card-title">Media Training<br>&amp; Workshops</div><div class="srv-card-desc">Practical training in digital media, content creation, social media and strategic communication.</div><div class="srv-card-footer"><div class="srv-card-footer-line"></div><a href="contact.html" class="srv-card-btn"><i class="fa-solid fa-arrow-right"></i></a></div></div>
+    </div>
+    <div class="srv-wide-grid">
+      <div class="srv-wide-card"><div class="srv-wide-card-left"><i class="fa-solid fa-microphone"></i><div class="srv-wide-card-title">Hosting &amp; Presenting</div><div class="srv-wide-card-desc">Professional on-camera and on-stage hosting, presentation and program moderation for events, brand shows and digital productions.</div><a href="contact.html" class="srv-wide-card-btn"><i class="fa-solid fa-arrow-right"></i></a></div><div class="srv-wide-card-img"><img src="assets/images/new/98cf633f-bec8-42c7-8942-7b58501309d5.jpg" alt=""></div></div>
+      <div class="srv-wide-card"><div class="srv-wide-card-left"><i class="fa-solid fa-mountain-sun"></i><div class="srv-wide-card-title">Travel Content Creation<br>&amp; Travel Consultancy</div><div class="srv-wide-card-desc">Travel documentaries, destination storytelling, vlogs and content for tourism brands, along with practical travel planning and content consultancy.</div><a href="contact.html" class="srv-wide-card-btn"><i class="fa-solid fa-arrow-right"></i></a></div><div class="srv-wide-card-img"><img src="assets/images/new/travel-hero.jpg" alt=""></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── INDUSTRIES ── -->
+<div class="srv-industries-wrap">
+  <div class="container">
+    <div class="srv-industries">
+      <div class="srv-ind-left"><div class="srv-ind-eyebrow">Industries I Work With</div><div class="srv-ind-title">Communication Solutions<br>Across Key Sectors</div></div>
+      <div class="srv-ind-icons">
+        <div class="srv-ind-item"><i class="fa-solid fa-heart-pulse"></i><span class="srv-ind-label">Healthcare<br>&amp; Wellness</span></div>
+        <div class="srv-ind-item"><i class="fa-solid fa-building"></i><span class="srv-ind-label">Real Estate<br>&amp; Property</span></div>
+        <div class="srv-ind-item"><i class="fa-solid fa-graduation-cap"></i><span class="srv-ind-label">Education<br>&amp; Learning</span></div>
+        <div class="srv-ind-item"><i class="fa-solid fa-spa"></i><span class="srv-ind-label">Health &amp;<br>Beauty</span></div>
+        <div class="srv-ind-item"><i class="fa-solid fa-mountain"></i><span class="srv-ind-label">Tourism<br>&amp; Travel</span></div>
+        <div class="srv-ind-item"><i class="fa-solid fa-people-group"></i><span class="srv-ind-label">Public Sector<br>&amp; Institutions</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── CTA ── -->
+<div class="srv-cta">
+  <div class="srv-cta-bg"></div>
+  <div class="srv-cta-overlay"></div>
+  <div class="container" style="position:relative;z-index:2;width:100%">
+    <div class="srv-cta-content">
+      <div class="srv-cta-eyebrow">Let's Work Together</div>
+      <h2 class="srv-cta-title">Have a Project in Mind?</h2>
+      <p class="srv-cta-desc">Let's discuss how strategic communication and creative media can help you achieve your goals.</p>
+      <a href="contact.html" class="inline-flex items-center gap-2 px-[26px] py-[14px] rounded-full font-bold text-sm bg-orange text-white hover:bg-orange-light transition-colors">Let's Talk &nbsp;<i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-ink text-muted-dark py-[44px]">
+  <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;align-items:center">
+    <div style="font-size:13px">© 2026 Atif Riaz Shahid. Digital Strategy &amp; Communications Consultant.</div>
+    <div style="display:flex;gap:20px;font-size:13px">
+      <a href="mailto:aatifriazshahid@gmail.com" class="hover:text-white">Email</a>
+      <a href="https://www.linkedin.com/in/atifriazshahid/" class="hover:text-white">LinkedIn</a>
+      <a href="contact.html" class="hover:text-white">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/nav.js"></script>
+</body>
+</html>
