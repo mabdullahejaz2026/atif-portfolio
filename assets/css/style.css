@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap');
 
 :root{
   --cream:#f4efe4;
@@ -14,7 +15,9 @@
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4{font-family:'Plus Jakarta Sans',system-ui,sans-serif;margin:0;font-weight:800;letter-spacing:-0.02em}
+h1,h2,h3,h4{font-family:'Bricolage Grotesque',sans-serif;margin:0;font-weight:800;letter-spacing:-0.02em}
+/* All weight-800 text uses Bricolage Grotesque 800 */
+[style*="font-weight:800"],[style*="font-weight: 800"],.font-extrabold,.srv-eyebrow,.srv-hero-title,.srv-card-title,.srv-wide-card-title,.srv-ind-title,.srv-cta-title,.section-label span{font-family:'Bricolage Grotesque',sans-serif!important}
 p{margin:0}
 a{text-decoration:none;color:inherit}
 img{display:block;max-width:100%}
