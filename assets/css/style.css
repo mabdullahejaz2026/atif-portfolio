@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap');
 
 :root{
@@ -14,7 +14,7 @@
   --maxw:1180px;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{font-family:'Bricolage Grotesque',sans-serif;margin:0;font-weight:800;letter-spacing:-0.02em}
 /* All bold text (weight 700+) uses Bricolage Grotesque */
 b,strong,[style*="font-weight:700"],[style*="font-weight: 700"],[style*="font-weight:800"],[style*="font-weight: 800"],[style*="font-weight:900"],[style*="font-weight: 900"],.font-bold,.font-extrabold,.font-black,.srv-eyebrow,.srv-hero-title,.srv-card-title,.srv-wide-card-title,.srv-ind-title,.srv-cta-title,.srv-cta-eyebrow,.srv-ind-eyebrow,.srv-pill-text,.section-label span{font-family:'Bricolage Grotesque',sans-serif!important}
