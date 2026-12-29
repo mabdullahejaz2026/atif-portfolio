@@ -37,7 +37,18 @@ tailwind.config = {
 .ri-item{display:flex;align-items:flex-start;gap:9px}
 .card-dark{background:var(--ink);color:var(--cream)}
 .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
-@media(max-width:900px){.section-cols{grid-template-columns:1fr}}
+/* Proper sequenced rows: cards align in rows, equal height per row */
+.section-cols{align-items:stretch;grid-template-areas:"phil courses phd" "exp research phd" "qual research phd"}
+.section-cols>.col-stack{display:contents}
+.section-cols>.col-stack:nth-child(1)>*:nth-child(1){grid-area:phil}
+.section-cols>.col-stack:nth-child(1)>*:nth-child(2){grid-area:exp}
+.section-cols>.col-stack:nth-child(1)>*:nth-child(3){grid-area:qual}
+.section-cols>.col-stack:nth-child(2)>*:nth-child(1){grid-area:courses}
+.section-cols>.col-stack:nth-child(2)>*:nth-child(2){grid-area:research;display:flex;flex-direction:column}
+.section-cols>.col-stack:nth-child(2)>*:nth-child(2)>div:last-child{flex:1}
+.section-cols>.col-stack:nth-child(2)>*:nth-child(2)>div:last-child>.card{flex:1}
+.section-cols>.card-dark{grid-area:phd}
+@media(max-width:900px){.section-cols{grid-template-columns:1fr;grid-template-areas:none}.section-cols>.col-stack{display:flex}.section-cols>.col-stack>*,.section-cols>.card-dark{grid-area:auto}}
 </style>
 </head>
 <body>
